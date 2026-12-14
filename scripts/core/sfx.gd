@@ -10,7 +10,8 @@ extends RefCounted
 ## Каталог событий (договорённость между ветками; новые — добавляйте сюда):
 ##   интерфейс : ui_tap ui_open ui_close ui_tab ui_toggle ui_buy ui_deny ui_slider
 ##   деньги    : coin coins_big sell
-##   копка     : dig_dirt dig_stone dig_ore dig_gold dig_hard tile_break (старые имена — псевдонимы новых)
+##   копка     : dig_dirt dig_stone dig_ore dig_gold dig_hard tile_break (старые имена — псевдонимы новых;
+##               земля наоборот: dig_dirt_shovel/dig_dirt_pick — псевдонимы старого dig_dirt, владелец 05.11)
 ##               удар материал×инструмент (scripts/fx/dig_sound.gd, tools/audio_dig.py):
 ##               dig_dirt_shovel dig_dirt_pick dig_dirt_drill dig_peat_shovel dig_peat_pick dig_peat_drill
 ##               dig_stone_pick dig_stone_drill dig_ore_shovel dig_ore_pick dig_ore_drill

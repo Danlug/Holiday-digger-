@@ -197,15 +197,15 @@
    "voices": 1
   },
   "dig_dirt": {
-   "cd": 45,
+   "cd": 35,
    "db": 0.0,
    "files": [
-    "sfx/dig_dirt_pick_1.wav",
-    "sfx/dig_dirt_pick_2.wav",
-    "sfx/dig_dirt_pick_3.wav"
+    "sfx/dig_dirt_1.wav",
+    "sfx/dig_dirt_2.wav",
+    "sfx/dig_dirt_3.wav"
    ],
    "prio": 1,
-   "pv": 0.08,
+   "pv": 0.09,
    "voices": 2
   },
   "dig_dirt_drill": {
@@ -221,27 +221,27 @@
    "voices": 2
   },
   "dig_dirt_pick": {
-   "cd": 45,
+   "cd": 35,
    "db": 0.0,
    "files": [
-    "sfx/dig_dirt_pick_1.wav",
-    "sfx/dig_dirt_pick_2.wav",
-    "sfx/dig_dirt_pick_3.wav"
+    "sfx/dig_dirt_1.wav",
+    "sfx/dig_dirt_2.wav",
+    "sfx/dig_dirt_3.wav"
    ],
    "prio": 1,
-   "pv": 0.08,
+   "pv": 0.09,
    "voices": 2
   },
   "dig_dirt_shovel": {
-   "cd": 45,
+   "cd": 35,
    "db": 0.0,
    "files": [
-    "sfx/dig_dirt_shovel_1.wav",
-    "sfx/dig_dirt_shovel_2.wav",
-    "sfx/dig_dirt_shovel_3.wav"
+    "sfx/dig_dirt_1.wav",
+    "sfx/dig_dirt_2.wav",
+    "sfx/dig_dirt_3.wav"
    ],
    "prio": 1,
-   "pv": 0.08,
+   "pv": 0.09,
    "voices": 2
   },
   "dig_gem_drill": {

@@ -163,6 +163,8 @@ def _register_strikes():
         for tool in TOOLS:
             if tool == "shovel" and mat not in SHOVEL_MATERIALS:
                 continue
+            if mat == "dirt" and tool != "drill":
+                continue   # земля лопатой и киркой — старый dig_dirt (ниже), не слоёный удар
             name = "dig_%s_%s" % (mat, tool)
             prio = 2 if mat in ("gold", "gem", "hard") else 1
             peak = {"dirt": 0.78, "peat": 0.74, "stone": 0.84, "ore": 0.84, "gold": 0.84, "gem": 0.8, "hard": 0.9}[mat]
@@ -170,6 +172,19 @@ def _register_strikes():
             def fn(rng, v, mat=mat, tool=tool):
                 return finish_strike(mat, strike(mat, tool, rng, v), tool)
             sfx(name, peak=peak, pv=0.08, prio=prio, voices=2, cd=45, variants=3)(fn)
+
+
+
+# Владелец 05.11: «Звук копки земли был лучше» — рецепт раунда 5 из audio_sfx.py
+# дословно (то же имя → тот же seed → те же файлы dig_dirt_1..3.wav). Лопата и
+# кирка по земле зовут его через ALIASES (dig_dirt_shovel/dig_dirt_pick → dig_dirt);
+# бур по земле остаётся слоёным ударом (дробь + тело), как у остальных материалов.
+@sfx("dig_dirt", peak=0.8, pv=0.09, prio=1, voices=2, cd=35, variants=3)   # voices=2: не «пулемёт» (test_dig_sound)
+def _dig_dirt_classic(rng, v):
+    thump = body(100 + 9 * v, 52, 0.13, 0.05)
+    crunch = nburst(0.15, rng, lo=140, hi=1500 + 250 * v, decay=0.04, attack=0.002)
+    crumbs = grit(0.14, rng, 7, hi=2200)
+    return mix(0.16, [(0, thump, 0.8), (0, crunch, 0.9), (0.01, crumbs, 0.45)])
 
 
 _register_strikes()

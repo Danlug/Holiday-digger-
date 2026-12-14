@@ -188,7 +188,9 @@ def _sell(rng, v):
 # --------------------------------------------------------------------------
 
 ALIASES = {
-    "dig_dirt": "dig_dirt_pick",
+    # земля лопатой и киркой — старый звук dig_dirt (владелец 05.11: «был лучше»)
+    "dig_dirt_shovel": "dig_dirt",
+    "dig_dirt_pick": "dig_dirt",
     "dig_stone": "dig_stone_pick",
     "dig_ore": "dig_ore_pick",
     "dig_gold": "dig_gold_pick",
